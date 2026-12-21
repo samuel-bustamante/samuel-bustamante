@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Samuel Bustamante Larriet&nbsp;👋</h1>
 
 <p align="center">
-  PhD Student · Software Engineer · MSc in Web Engineering · Knowledge Graphs · Semantic Web · Rust
+  Software Engineer | MSc in Web Engineering | PhD Student in Computer Science
   <br />
   <sub>Full-time researcher at <b>WESO</b> (Web Semantics Oviedo) · Core maintainer of <b>rudof</b></sub>
 </p>
@@ -40,9 +40,13 @@
 <tr>
 <td width="68%" valign="middle">
 
-I have a degree in **Software Engineering** and an MSc in **Web Engineering**, both from the University of Oviedo. I'm based in **Spain** and work full-time as a researcher at **[WESO](https://www.weso.es/)** (Web Semantics Oviedo), where I'm in the **first year of my PhD**. My interest lies in **knowledge representation** and, in particular, in applying **knowledge graph** technologies to real-world problems.
+I am a **software engineer** with a **master's degree in Web Engineering**, and I am now doing a **PhD in Computer Science**, which says a lot about my hunger to keep learning. As an engineer I do not marry any one technology: I look for the solution that best meets the requirements of the project in front of me. That is why I love learning and exploring new technologies, and putting them to work in real projects.
 
-Most of my work goes into **[rudof](https://github.com/rudof-project/rudof)**, an open-source Rust library that provides tools for working with **knowledge graphs**, which I help develop and maintain. **Rust** is my language of choice these days, but I'm happy to use whatever fits the problem best. I also really enjoy **architectural and design patterns** and the **infrastructure** side of software: building systems that are not just *correct*, but well-structured, easily maintainable and reliable.
+I find knowledge representation especially interesting, in particular the use of **knowledge graphs** as solutions to real projects. Another of my passions is **artificial intelligence**: how it can be applied to all kinds of projects, and how it is changing the software development process itself.
+
+I also really enjoy **architectural and design patterns** and the **infrastructure** side of software: building systems that are not just *correct*, but well-structured, easily maintainable and reliable.
+
+I currently hold a full-time research contract with the **[WESO](https://www.weso.es/)** (Web Semantics Oviedo) research group at the University of Oviedo, where one of my main responsibilities is the development and maintenance of **[rudof](https://github.com/rudof-project/rudof)**, an open source library written in Rust that provides tooling for the knowledge graph ecosystem.
 
 </td>
 <td width="32%" valign="middle" align="center">
